@@ -7,9 +7,9 @@ import { Menu, X } from 'lucide-react';
 import BookDemoButton from './BookDemoButton';
 
 const LINKS = [
-  { href: '/platform', label: 'Platform' },
-  { href: '/results', label: 'Why it pays' },
-  { href: '/pricing', label: 'Pricing' },
+  { href: '/#how', label: 'How it works' },
+  { href: '/#pricing', label: 'Pricing' },
+  { href: '/#fit', label: 'Who it is for' },
 ];
 
 export default function Nav() {
@@ -49,8 +49,7 @@ export default function Nav() {
           ))}
         </div>
         <div className="nav-cta">
-          <a href="https://app.plumflow.io" className="nav-signin">Sign in</a>
-          <BookDemoButton className="nav-book">Book a demo</BookDemoButton>
+          <BookDemoButton className="nav-book">Book a call</BookDemoButton>
           <button
             className="nav-burger"
             aria-label={open ? 'Close menu' : 'Open menu'}
@@ -73,7 +72,6 @@ export default function Nav() {
               {l.label}
             </Link>
           ))}
-          <a href="https://app.plumflow.io">Sign in</a>
         </div>
       )}
     </nav>

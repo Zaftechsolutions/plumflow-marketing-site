@@ -5,11 +5,11 @@ import { useEffect, useRef, useState } from 'react';
 type Msg = { role: 'user' | 'assistant'; content: string };
 
 const GREETING =
-  "Hi, I'm Ash. Ask me anything about how PlumFlow finds commercial plumbing contracts, what it costs to run outreach, or how a demo works.";
+  "Hi, I'm Ash. Ask me how PlumFlow gets commercial plumbers onto approved vendor lists, what it costs, or what the guarantee covers.";
 
 const PROMPTS = [
-  'How does PlumFlow find leads?',
-  'What makes the emails different?',
+  'How does PlumFlow find buyers?',
+  'What does the guarantee cover?',
   'How much does it cost?',
 ];
 
@@ -165,7 +165,7 @@ export default function Chatbot() {
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" /></svg>
             </button>
           </form>
-          <div className="cb-foot">Answers can be imperfect. For specifics, book a demo.</div>
+          <div className="cb-foot">Answers can be imperfect. For specifics, book a 15-minute call.</div>
         </div>
       )}
 

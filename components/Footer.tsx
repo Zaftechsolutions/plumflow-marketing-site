@@ -11,17 +11,17 @@ export default function Footer() {
               <b style={{ fontFamily: 'var(--font-d)', fontSize: 17, color: 'var(--d-tx)' }}>PlumFlow</b>
             </div>
             <p>
-              The outbound sales system for commercial plumbing. It finds the
-              buildings, reaches the decision-makers, and keeps the follow-up
-              honest, so the work finds you.
+              The system that gets commercial plumbers onto approved vendor
+              lists. PlumFlow finds the buyers, writes to them, follows up and
+              hands you the meetings.
             </p>
           </div>
           <div>
-            <h4>Product</h4>
-            <Link href="/platform">Platform</Link>
-            <Link href="/results">Why it pays</Link>
-            <Link href="/pricing">Pricing</Link>
-            <a href="https://app.plumflow.io">Sign in</a>
+            <h4>PlumFlow</h4>
+            <Link href="/#how">How it works</Link>
+            <Link href="/#pricing">Pricing</Link>
+            <Link href="/#guarantee">Guarantee</Link>
+            <Link href="/#fit">Who it is for</Link>
           </div>
           <div>
             <h4>Company</h4>
@@ -31,14 +31,12 @@ export default function Footer() {
           </div>
           <div>
             <h4>Built for</h4>
-            <span style={{ display: 'block', fontSize: 14.5, marginBottom: 11 }}>Commercial plumbing companies</span>
-            <span style={{ display: 'block', fontSize: 14.5, marginBottom: 11 }}>Mechanical contractors</span>
-            <span style={{ display: 'block', fontSize: 14.5 }}>Multi-branch contractor groups</span>
+            <span style={{ display: 'block', fontSize: 14.5 }}>Commercial plumbing companies</span>
           </div>
         </div>
         <div className="footer-btm">
           <span>© {new Date().getFullYear()} PlumFlow. All rights reserved.</span>
-          <span>Built in the field, not in a lab.</span>
+          <span>Built over almost a year. Tested live.</span>
         </div>
       </div>
     </footer>

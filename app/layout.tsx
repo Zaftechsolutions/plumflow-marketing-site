@@ -11,13 +11,13 @@ const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500", "600"],
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://plumflow.io"),
-  title: "PlumFlow · The outbound sales system for commercial plumbing",
+  title: "PlumFlow · Get onto approved vendor lists",
   description:
-    "PlumFlow finds the facility managers who sign maintenance contracts, writes outreach that sounds like you, and tells you exactly who to call next. Built for commercial plumbing companies across the United States.",
+    "PlumFlow is an AI-powered outbound system built for commercial plumbing. It finds the facilities managers, writes to them, follows up, asks to get you approved, and hands you the meetings.",
   openGraph: {
-    title: "PlumFlow · The outbound sales system for commercial plumbing",
+    title: "PlumFlow · Get onto approved vendor lists",
     description:
-      "Finds the right decision-makers, writes outreach that sounds like you, and tells you who to call next. Built for commercial plumbing companies across the United States.",
+      "PlumFlow is an AI-powered outbound system built for commercial plumbing. It finds the facilities managers, writes to them, follows up, asks to get you approved, and hands you the meetings.",
     url: "https://plumflow.io",
     siteName: "PlumFlow",
     type: "website",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   // large one has to be asked for explicitly.
   twitter: {
     card: "summary_large_image",
-    title: "PlumFlow · The outbound sales system for commercial plumbing",
+    title: "PlumFlow · Get onto approved vendor lists",
     description:
-      "Finds the right decision-makers, writes outreach that sounds like you, and tells you who to call next. Built for commercial plumbing companies across the United States.",
+      "PlumFlow is an AI-powered outbound system built for commercial plumbing. It finds the facilities managers, writes to them, follows up, asks to get you approved, and hands you the meetings.",
   },
   // Icons come from the app/ file conventions now: favicon.ico, icon.svg and
   // apple-icon.png. They used to be pointed at logo.png, which was still the
