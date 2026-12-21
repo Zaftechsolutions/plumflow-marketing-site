@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 type Msg = { role: 'user' | 'assistant'; content: string };
 
 const GREETING =
-  "Hi, I'm Ash. Ask me how PlumFlow helps commercial plumbers pursue approved vendor status, what it costs, or what the guarantee covers.";
+  "Hi, I'm Ash. Ask me how PlumFlow helps commercial plumbers win new accounts and grow recurring service revenue, what it costs, or what the guarantee covers.";
 
 const PROMPTS = [
   'How does PlumFlow find buyers?',
