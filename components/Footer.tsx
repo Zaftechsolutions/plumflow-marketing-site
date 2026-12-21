@@ -11,9 +11,7 @@ export default function Footer() {
               <b style={{ fontFamily: 'var(--font-d)', fontSize: 17, color: 'var(--d-tx)' }}>PlumFlow</b>
             </div>
             <p>
-              The system that gets commercial plumbers onto approved vendor
-              lists. PlumFlow finds the buyers, writes to them, follows up and
-              hands you the meetings.
+              Commercial plumbing outreach for approved and backup vendor opportunities.
             </p>
           </div>
           <div>
@@ -22,6 +20,8 @@ export default function Footer() {
             <Link href="/#pricing">Pricing</Link>
             <Link href="/#guarantee">Guarantee</Link>
             <Link href="/#fit">Who it is for</Link>
+            <Link href="/#calculator">Contract calculator</Link>
+            <Link href="/#faq">FAQs</Link>
           </div>
           <div>
             <h4>Company</h4>

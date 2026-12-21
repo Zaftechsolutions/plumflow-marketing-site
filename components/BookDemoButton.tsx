@@ -1,6 +1,6 @@
 'use client';
 
-const CALENDLY_URL = 'https://calendly.com/plumflowio/30min';
+const CALENDLY_URL = 'https://calendly.com/plumflow-ai/30-minute-meeting';
 
 interface BookDemoButtonProps {
   className?: string;
@@ -10,15 +10,18 @@ interface BookDemoButtonProps {
 
 export default function BookDemoButton({ className, children, onClick }: BookDemoButtonProps) {
   const openCalendly = (e: React.MouseEvent) => {
-    e.preventDefault();
     onClick?.();
-    if (typeof window !== 'undefined' && (window as any).Calendly) {
-      (window as any).Calendly.initPopupWidget({ url: CALENDLY_URL });
-    }
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const widget = (window as Window & {
+      Calendly?: { initPopupWidget: (options: { url: string }) => void }
+    }).Calendly;
+    if (!widget?.initPopupWidget) return;
+    widget.initPopupWidget({ url: CALENDLY_URL });
+    e.preventDefault();
   };
 
   return (
-    <a href="#" className={className} onClick={openCalendly}>
+    <a href={CALENDLY_URL} className={className} onClick={openCalendly}>
       {children}
     </a>
   );

@@ -10,15 +10,15 @@ const instrument = Instrument_Serif({ subsets: ["latin"], weight: "400", style: 
 const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://plumflow.io"),
-  title: "PlumFlow · Get onto approved vendor lists",
+  metadataBase: new URL("https://www.plumflow.io"),
+  title: "Commercial Plumbing Lead Generation & Vendor Outreach | PlumFlow",
   description:
-    "PlumFlow is an AI-powered outbound system built for commercial plumbing. It finds the facilities managers, writes to them, follows up, asks to get you approved, and hands you the meetings.",
+    "Reach local facility managers about commercial plumbing service and approved vendor opportunities. PlumFlow manages outreach and follow-up from $1,500 a month.",
   openGraph: {
-    title: "PlumFlow · Get onto approved vendor lists",
+    title: "Commercial Plumbing Lead Generation & Vendor Outreach | PlumFlow",
     description:
-      "PlumFlow is an AI-powered outbound system built for commercial plumbing. It finds the facilities managers, writes to them, follows up, asks to get you approved, and hands you the meetings.",
-    url: "https://plumflow.io",
+      "Reach local facility managers about commercial plumbing service and approved vendor opportunities. PlumFlow manages outreach and follow-up from $1,500 a month.",
+    url: "https://www.plumflow.io",
     siteName: "PlumFlow",
     type: "website",
   },
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   // large one has to be asked for explicitly.
   twitter: {
     card: "summary_large_image",
-    title: "PlumFlow · Get onto approved vendor lists",
+    title: "Commercial Plumbing Lead Generation & Vendor Outreach | PlumFlow",
     description:
-      "PlumFlow is an AI-powered outbound system built for commercial plumbing. It finds the facilities managers, writes to them, follows up, asks to get you approved, and hands you the meetings.",
+      "Reach local facility managers about commercial plumbing service and approved vendor opportunities. PlumFlow manages outreach and follow-up from $1,500 a month.",
   },
   // Icons come from the app/ file conventions now: favicon.ico, icon.svg and
   // apple-icon.png. They used to be pointed at logo.png, which was still the
