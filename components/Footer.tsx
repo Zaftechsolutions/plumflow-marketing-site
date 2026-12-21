@@ -11,7 +11,7 @@ export default function Footer() {
               <b style={{ fontFamily: 'var(--font-d)', fontSize: 17, color: 'var(--d-tx)' }}>PlumFlow</b>
             </div>
             <p>
-              Commercial plumbing outreach for approved and backup vendor opportunities.
+              Business development for commercial plumbers who want more service agreements and repeat work.
             </p>
           </div>
           <div>

@@ -35,8 +35,8 @@ export default function Home() {
         </video>
         <div className="spec-strip" aria-hidden>
           <div className="spec-strip-in">
-            <span>Outbound system <b>/</b> commercial plumbing</span>
-            <span>Named buyers, not generic inboxes</span>
+            <span>Business development <b>/</b> commercial plumbing</span>
+            <span>Service agreements and repeat work</span>
             <span>For contractors across the United States</span>
           </div>
         </div>
@@ -44,13 +44,13 @@ export default function Home() {
           <div className="hero-grid">
             <div>
               <h1 className="h1 rv">
-                Reach the people who manage{' '}
-                <span className="hero-accent">approved vendor lists.</span>
+                Turn More Commercial Buildings Into{' '}
+                <span className="hero-accent">Long-Term Revenue.</span>
               </h1>
               <p className="hero-sub rv" data-d="1">
-                We help commercial plumbers reach local facility managers, ask about
-                becoming an approved or backup vendor and follow up. You get interested
-                replies with a clear next step.
+                PlumFlow helps commercial plumbing companies win new accounts and grow recurring service revenue.
+                We start conversations with property and facility managers about maintenance agreements,
+                repairs and multi-site work your crews can take on.
               </p>
               <div className="hero-ctas rv" data-d="2">
                 <BookDemoButton className="btn btn-copper">
@@ -67,17 +67,17 @@ export default function Home() {
               <div className="ticket-behind" />
               <div className="ticket">
                 <div className="tk-hd">
-                  <b>PlumFlow · Opportunity handover</b>
+                  <b>PlumFlow · Account opportunity</b>
                   <span>Example</span>
                 </div>
                 <div className="tk-body">
                   <div className="tk-row"><small>Contact</small><span>Dana Whitfield</span></div>
                   <div className="tk-row"><small>Title</small><span>Facilities Manager</span></div>
                   <div className="tk-row"><small>Company</small><span>Harborview Hotels · 3 sites</span></div>
-                  <div className="tk-row"><small>Asked for</small><span>Vendor onboarding forms</span></div>
-                  <div className="tk-row"><small>Came from</small><span>Follow-up 2</span></div>
+                  <div className="tk-row"><small>Asked for</small><span>Quarterly drain service quote</span></div>
+                  <div className="tk-row"><small>Scope</small><span>3 hotels · 4 visits each year</span></div>
                   <div className="tk-row"><small>Next step</small><span>Call Tue 10am</span></div>
-                  <div className="tk-stamp">Meeting handed over</div>
+                  <div className="tk-stamp">Pricing requested</div>
                 </div>
               </div>
             </div>
@@ -88,11 +88,11 @@ export default function Home() {
             <div className="pipe-stages">
               <div className="pipe-line"><i /></div>
               {[
-                ['Found', 'The person who hires the plumber'],
-                ['Written', 'About their building'],
-                ['Followed up', 'Up to three times'],
-                ['Interested', 'A buyer replies'],
-                ['Handoff', 'Contact and next step'],
+                ['Territory', 'Where your crews work'],
+                ['Accounts', 'Properties that fit'],
+                ['Service', 'Work you want to grow'],
+                ['Interest', 'A buyer responds'],
+                ['Next step', 'Your team takes over'],
               ].map(([name, sub], i) => (
                 <div key={name} className={`pipe-stage${i === 4 ? ' hot' : ''}`}>
                   <div className="pipe-dot" />
@@ -108,7 +108,7 @@ export default function Home() {
       {/* ── PROOF BAR ── */}
       <section className="sec-tight">
         <div className="wrap">
-          <p className="eyebrow rv">Built over almost a year. Tested live, not bought off the shelf.</p>
+          <p className="eyebrow rv">Building your commercial pipeline</p>
           <div className="grid-3" style={{ marginTop: 32 }}>
             {[
               ['Weekly reports', 'See who we contacted, who replied and which buyers took the next step.'],
@@ -127,19 +127,19 @@ export default function Home() {
       {/* ── PROBLEM ── */}
       <section className="sec dark dark-grid">
         <div className="wrap">
-          <span className="eyebrow rv">Why outreach fails</span>
+          <span className="eyebrow rv">Growing beyond referrals</span>
           <h2 className="h2 rv" data-d="1" style={{ maxWidth: 640, margin: '18px 0 14px' }}>
-            Most plumbing companies give up on outbound before it works.
+            A busy week doesn’t tell you what’s booked next quarter.
           </h2>
           <p className="lead rv" data-d="2" style={{ maxWidth: 560, marginBottom: 52 }}>
-            Your work is good. Your prices are fair. The problem is how the
-            outreach gets done.
+            When your crews are handling urgent calls, who’s talking to the property manager
+            about the next maintenance agreement?
           </p>
           <div className="grid-3">
             {([
-              [UserX, 'The wrong people get the email', 'Bought lists are full of realtors, HR staff and accountants. None of them hire a plumber. Every email to them is wasted, and it hurts your email reputation too.'],
-              [MailX, 'One email, then nothing', 'Most opportunities come from the second, third or fourth email. If you send one and stop, you miss most of them.'],
-              [Clock, 'Nobody owns it', "You're on the tools, running crews and taking emergency calls. Outreach is the first thing that gets dropped. It's also the thing that fills your schedule next month."],
+              [UserX, 'The same customers keep calling', 'Referrals bring good work, but they rarely let you choose the next account, neighborhood or type of property.'],
+              [MailX, 'A repair stays a one-off job', 'A restaurant may need a drain cleared today and preventive service every quarter. Those are two different conversations.'],
+              [Clock, 'Renewal dates slip by', 'A facility manager may be happy with their plumber today. Knowing when they review service agreements gives you a reason to reconnect.'],
             ] as const).map(([Icon, title, body], i) => (
               <div key={title} className="card rv" data-d={String(i + 1)}>
                 <div className="icon-tile"><Icon size={20} /></div>
@@ -156,22 +156,22 @@ export default function Home() {
         <div className="wrap">
           <span className="eyebrow rv">What PlumFlow does</span>
           <h2 className="h2 rv" data-d="1" style={{ maxWidth: 720, margin: '18px 0 14px' }}>
-            PlumFlow handles your outbound from start to finish and{' '}
-            <span style={{ color: 'var(--accent)' }}>passes interested buyers to you.</span>
+            We develop new accounts.{' '}
+            <span style={{ color: 'var(--accent)' }}>You quote and close the work.</span>
           </h2>
           <p className="lead rv" data-d="2" style={{ maxWidth: 600, marginBottom: 48 }}>
-            PlumFlow was built for one job: winning commercial plumbing
-            contracts. It does every step below. There&apos;s nothing for you to
-            learn or manage.
+            Tell us which services are profitable for you and where your trucks already run.
+            We build a list of nearby accounts around that work and manage the outreach for you.
+            
           </p>
           <div className="grid-2" style={{ gap: 14 }}>
             {([
-              [Search, 'PlumFlow finds the buyers.', "It looks at real commercial buildings in your service area and finds the person who hires the plumber. That's usually a facilities manager, an operations director or the owner. It checks each email address before writing a word. Realtors, HR and generic inboxes are left out."],
-              [PenLine, 'PlumFlow writes each email for that person.', "Each email is about that person's building and their kind of business. It reads like a note from your company, because it goes out under your name."],
-              [Send, 'PlumFlow sends and follows up.', 'Emails go out from your own mailboxes, at a measured pace. Each buyer gets a first email and up to three follow-ups over about three weeks. The moment someone replies, the follow-ups stop.'],
-              [BadgeCheck, 'PlumFlow asks to get you approved.', "Most commercial buyers only use plumbers on their approved vendor list. If you're not on it, you never hear about the work. So PlumFlow's emails ask the buyer to add you as an approved or backup vendor. These are the emails that get the most replies."],
-              [CalendarCheck, 'PlumFlow shares the next step.', 'When a buyer replies interested, asks for pricing or agrees to a call, PlumFlow sends it to you. You get the name, the company and the next step. You take the call and close the work.'],
-              [FileText, 'PlumFlow sends you a weekly report.', 'A short email every week: who was contacted, who replied and what turned into an opportunity.'],
+              [Search, 'Choose the right properties.', 'We look for buildings in your service area that match the work you want, from restaurants with recurring drain needs to apartment portfolios.'],
+              [PenLine, 'Reach the person who awards the work.', 'We identify the manager responsible for plumbing service, verify their email and write to them under your company name.'],
+              [Send, 'Keep conversations moving.', 'We follow up by email up to three times over roughly three weeks. Automated follow-ups stop when a buyer responds.'],
+              [BadgeCheck, 'Find a way into the account.', 'Some properties need a backup plumber before they consider a service agreement. Where approval is required, we ask how your team can qualify.'],
+              [CalendarCheck, 'Know what the buyer wants.', 'When a manager shows interest, requests pricing or agrees to a call, we share the contact, the request and the next step. Your team handles the estimate.'],
+              [FileText, 'Review opportunities each week.', 'See who we contacted, who responded and which conversations became qualified opportunities. Compare them with your estimates and won jobs.'],
             ] as const).map(([Icon, title, body], i) => (
               <div key={title} className="card rv" data-d={String((i % 2) + 1)} style={{ display: 'flex', gap: 18, padding: 24 }}>
                 <div className="icon-tile" style={{ marginBottom: 0, flexShrink: 0 }}><Icon size={19} /></div>
@@ -188,22 +188,22 @@ export default function Home() {
       <section className="sec-tight" id="example">
         <div className="wrap pf-info">
           <span className="eyebrow">Illustrative walkthrough · Fictional hotel group</span>
-          <h2 className="h2">From three hotels to one vendor contact</h2>
+          <h2 className="h2">One hotel group. Twelve potential service visits a year.</h2>
           <details open>
             <summary>1. Find the person responsible for plumbing</summary>
             <p>Three hotels in your service area share a facilities manager. We verify the contact and tailor the message to the sites your crew can cover.</p>
           </details>
           <details>
-            <summary>2. Ask about backup coverage</summary>
-            <p>Hi Dana, do your three hotels share a backup plumber for after-hours drain calls? Our team covers all three locations. Who handles new vendor applications?</p>
+            <summary>2. Ask about quarterly drain service</summary>
+            <p>Hi Dana, do you schedule drain cleaning across all three hotel kitchens together? Our crews cover each location. Would a quarterly service quote for all three be useful?</p>
           </details>
           <details>
-            <summary>3. Review the reply and handoff</summary>
-            <p>After the second follow-up, Dana asks for an insurance certificate and a Tuesday call. Outreach stops. Your team receives the request, contact details and next step. Vendor approval is still pending.</p>
+            <summary>3. Turn interest into a pricing conversation</summary>
+            <p>Dana requests pricing and suggests a Tuesday call. We pass the request to your team. You confirm access, drain counts and service hours before quoting.</p>
           </details>
           <details>
-            <summary>4. See the weekly report entry</summary>
-            <p>Harborview Hotels · Facilities manager · Interested after follow-up 2 · Send insurance certificate and confirm Tuesday’s call.</p>
+            <summary>4. Estimate the recurring work</summary>
+            <p>Three hotels at four visits each would mean 12 scheduled visits per year if you win the agreement. Multiply 12 by your price per visit to estimate annual revenue, then subtract your direct costs to estimate gross profit.</p>
           </details>
         </div>
       </section>
@@ -336,7 +336,7 @@ export default function Home() {
             {[
               ['Book a 30-minute call.', "You talk through your territory, your services and the work you want. If PlumFlow isn't a good fit, you'll hear it on the call."],
               ['PlumFlow is set up for you.', 'Once you sign, PlumFlow is set up for your territory, your target companies and your services. Your sending mailboxes are set up too. This takes about a week.'],
-              ['PlumFlow starts.', 'It finds the buyers, writes, sends and follows up. You get a report every week, and a handoff for every qualified opportunity.'],
+              ['Start pursuing new accounts.', 'We run outreach and report on opportunities each week. Your team follows up with interested buyers, quotes the work and tracks new revenue.'],
             ].map(([title, body], i) => (
               <div key={title} className="card rv" data-d={String(i + 1)}>
                 <div className="step-num" style={{ marginBottom: 16 }}>{i + 1}</div>
@@ -352,10 +352,10 @@ export default function Home() {
       <section className="sec" style={{ textAlign: 'center' }}>
         <div className="wrap">
           <h2 className="h2" style={{marginBottom:18}}>
-            Which buildings could your team service next?
+            Which commercial accounts would you like to win next?
           </h2>
           <p className="lead rv" data-d="1" style={{ maxWidth: 560, margin: '0 auto 36px' }}>
-            Book a 30-minute call to review your territory, target buyers and pricing.
+            In 30 minutes, we’ll review your service area, the work you want more of and what it would cost to pursue those accounts.
           </p>
           <div className="rv" data-d="2">
             <BookDemoButton className="btn btn-copper">

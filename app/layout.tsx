@@ -11,13 +11,13 @@ const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500", "600"],
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.plumflow.io"),
-  title: "Commercial Plumbing Lead Generation & Vendor Outreach | PlumFlow",
+  title: "Commercial Plumbing Business Development | PlumFlow",
   description:
-    "Reach local facility managers about commercial plumbing service and approved vendor opportunities. PlumFlow manages outreach and follow-up from $1,500 a month.",
+    "Turn more commercial buildings into long-term revenue. PlumFlow helps commercial plumbers pursue maintenance agreements, repeat service and multi-site accounts.",
   openGraph: {
-    title: "Commercial Plumbing Lead Generation & Vendor Outreach | PlumFlow",
+    title: "Commercial Plumbing Business Development | PlumFlow",
     description:
-      "Reach local facility managers about commercial plumbing service and approved vendor opportunities. PlumFlow manages outreach and follow-up from $1,500 a month.",
+      "Turn more commercial buildings into long-term revenue. PlumFlow helps commercial plumbers pursue maintenance agreements, repeat service and multi-site accounts.",
     url: "https://www.plumflow.io",
     siteName: "PlumFlow",
     type: "website",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   // large one has to be asked for explicitly.
   twitter: {
     card: "summary_large_image",
-    title: "Commercial Plumbing Lead Generation & Vendor Outreach | PlumFlow",
+    title: "Commercial Plumbing Business Development | PlumFlow",
     description:
-      "Reach local facility managers about commercial plumbing service and approved vendor opportunities. PlumFlow manages outreach and follow-up from $1,500 a month.",
+      "Turn more commercial buildings into long-term revenue. PlumFlow helps commercial plumbers pursue maintenance agreements, repeat service and multi-site accounts.",
   },
   // Icons come from the app/ file conventions now: favicon.ico, icon.svg and
   // apple-icon.png. They used to be pointed at logo.png, which was still the
