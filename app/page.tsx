@@ -1,8 +1,12 @@
+import ContractCalculator from '@/components/ContractCalculator';
+import BuyerGuide from '@/components/BuyerGuide';
 import { UserX, MailX, Clock, Search, PenLine, Send, BadgeCheck, CalendarCheck, FileText, ArrowRight, Check, X } from 'lucide-react';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import Fx from '@/components/Fx';
 import BookDemoButton from '@/components/BookDemoButton';
+
+export const metadata = { alternates: { canonical: 'https://www.plumflow.io/' } };
 
 export default function Home() {
   return (
@@ -40,23 +44,21 @@ export default function Home() {
           <div className="hero-grid">
             <div>
               <h1 className="h1 rv">
-                The system that gets commercial plumbers onto{' '}
+                Reach the people who manage{' '}
                 <span className="hero-accent">approved vendor lists.</span>
               </h1>
               <p className="hero-sub rv" data-d="1">
-                PlumFlow is an AI-powered outbound system built for commercial
-                plumbing. It took almost a year to build and was tested live. It
-                finds the facilities managers, writes to them, follows up, and
-                asks to get you approved. When one says yes, PlumFlow hands you
-                the meeting. You close the work.
+                We help commercial plumbers reach local facility managers, ask about
+                becoming an approved or backup vendor and follow up. You get interested
+                replies with a clear next step.
               </p>
               <div className="hero-ctas rv" data-d="2">
                 <BookDemoButton className="btn btn-copper">
-                  Book a 15-minute call <ArrowRight size={16} />
+                  Book a 30-minute call <ArrowRight size={16} />
                 </BookDemoButton>
               </div>
               <p className="hero-note rv" data-d="2" style={{ color: 'var(--d-tx-3)' }}>
-                Nothing to install and nothing to learn. You take the meetings.
+                From $1,500 a month · No setup fee · Three-month minimum
               </p>
             </div>
 
@@ -88,9 +90,9 @@ export default function Home() {
               {[
                 ['Found', 'The person who hires the plumber'],
                 ['Written', 'About their building'],
-                ['Followed up', 'Until they reply'],
-                ['Approved', 'On their vendor list'],
-                ['Meeting', 'Handed to you'],
+                ['Followed up', 'Up to three times'],
+                ['Interested', 'A buyer replies'],
+                ['Handoff', 'Contact and next step'],
               ].map(([name, sub], i) => (
                 <div key={name} className={`pipe-stage${i === 4 ? ' hot' : ''}`}>
                   <div className="pipe-dot" />
@@ -109,7 +111,7 @@ export default function Home() {
           <p className="eyebrow rv">Built over almost a year. Tested live, not bought off the shelf.</p>
           <div className="grid-3" style={{ marginTop: 32 }}>
             {[
-              ['$50,000+ a year', 'What one commercial maintenance contract can be worth. One win pays for PlumFlow for a year.'],
+              ['Weekly reports', 'See who we contacted, who replied and which buyers took the next step.'],
               ['58% from follow-ups', 'Most opportunities come after the first email. PlumFlow follows up every time.'],
               ['11 days', 'The median time from the first email to an opportunity.'],
             ].map(([title, body], i) => (
@@ -155,7 +157,7 @@ export default function Home() {
           <span className="eyebrow rv">What PlumFlow does</span>
           <h2 className="h2 rv" data-d="1" style={{ maxWidth: 720, margin: '18px 0 14px' }}>
             PlumFlow handles your outbound from start to finish and{' '}
-            <span style={{ color: 'var(--accent)' }}>hands you the meetings.</span>
+            <span style={{ color: 'var(--accent)' }}>passes interested buyers to you.</span>
           </h2>
           <p className="lead rv" data-d="2" style={{ maxWidth: 600, marginBottom: 48 }}>
             PlumFlow was built for one job: winning commercial plumbing
@@ -166,9 +168,9 @@ export default function Home() {
             {([
               [Search, 'PlumFlow finds the buyers.', "It looks at real commercial buildings in your service area and finds the person who hires the plumber. That's usually a facilities manager, an operations director or the owner. It checks each email address before writing a word. Realtors, HR and generic inboxes are left out."],
               [PenLine, 'PlumFlow writes each email for that person.', "Each email is about that person's building and their kind of business. It reads like a note from your company, because it goes out under your name."],
-              [Send, 'PlumFlow sends and follows up.', 'Emails go out from your own mailboxes, at a steady pace that keeps your domain safe. Each buyer gets a first email and up to three follow-ups over about three weeks. The moment someone replies, the follow-ups stop.'],
+              [Send, 'PlumFlow sends and follows up.', 'Emails go out from your own mailboxes, at a measured pace. Each buyer gets a first email and up to three follow-ups over about three weeks. The moment someone replies, the follow-ups stop.'],
               [BadgeCheck, 'PlumFlow asks to get you approved.', "Most commercial buyers only use plumbers on their approved vendor list. If you're not on it, you never hear about the work. So PlumFlow's emails ask the buyer to add you as an approved or backup vendor. These are the emails that get the most replies."],
-              [CalendarCheck, 'PlumFlow hands you the meeting.', 'When a buyer replies interested, asks for pricing or agrees to a call, PlumFlow sends it to you. You get the name, the company and the next step. You take the call and close the work.'],
+              [CalendarCheck, 'PlumFlow shares the next step.', 'When a buyer replies interested, asks for pricing or agrees to a call, PlumFlow sends it to you. You get the name, the company and the next step. You take the call and close the work.'],
               [FileText, 'PlumFlow sends you a weekly report.', 'A short email every week: who was contacted, who replied and what turned into an opportunity.'],
             ] as const).map(([Icon, title, body], i) => (
               <div key={title} className="card rv" data-d={String((i % 2) + 1)} style={{ display: 'flex', gap: 18, padding: 24 }}>
@@ -183,29 +185,29 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── THE MATH ── */}
-      <section className="sec dark dark-grid">
-        <div className="wrap">
-          <span className="eyebrow rv">The math</span>
-          <h2 className="h2 rv" data-d="1" style={{ maxWidth: 620, margin: '18px 0 52px' }}>
-            One contract pays for a year.
-          </h2>
-          <div className="grid-3" style={{ gap: 44 }}>
-            <div className="rv" data-d="1">
-              <div className="stat-big">$50,000+</div>
-              <div className="stat-lbl">what one commercial maintenance contract can be worth each year, before any emergency calls</div>
-            </div>
-            <div className="rv" data-d="2">
-              <div className="stat-big">58%</div>
-              <div className="stat-lbl">the share of opportunities that come from follow-ups. PlumFlow sends every follow-up on time</div>
-            </div>
-            <div className="rv" data-d="3">
-              <div className="stat-big">$55k <em>to</em> $85k</div>
-              <div className="stat-lbl">what a sales hire costs in a year, and they take 3 to 6 months to get going. PlumFlow starts from $1,500 a month and is sending within weeks</div>
-            </div>
-          </div>
+      <section className="sec-tight" id="example">
+        <div className="wrap pf-info">
+          <span className="eyebrow">Illustrative walkthrough · Fictional hotel group</span>
+          <h2 className="h2">From three hotels to one vendor contact</h2>
+          <details open>
+            <summary>1. Find the person responsible for plumbing</summary>
+            <p>Three hotels in your service area share a facilities manager. We verify the contact and tailor the message to the sites your crew can cover.</p>
+          </details>
+          <details>
+            <summary>2. Ask about backup coverage</summary>
+            <p>Hi Dana, do your three hotels share a backup plumber for after-hours drain calls? Our team covers all three locations. Who handles new vendor applications?</p>
+          </details>
+          <details>
+            <summary>3. Review the reply and handoff</summary>
+            <p>After the second follow-up, Dana asks for an insurance certificate and a Tuesday call. Outreach stops. Your team receives the request, contact details and next step. Vendor approval is still pending.</p>
+          </details>
+          <details>
+            <summary>4. See the weekly report entry</summary>
+            <p>Harborview Hotels · Facilities manager · Interested after follow-up 2 · Send insurance certificate and confirm Tuesday’s call.</p>
+          </details>
         </div>
       </section>
+      <ContractCalculator />
 
       {/* ── PRICING + GUARANTEE ── */}
       <section className="sec" id="pricing">
@@ -224,10 +226,8 @@ export default function Home() {
                 companies PlumFlow contacts for you each month. You&apos;ll get
                 exact pricing on the call.
               </p>
-              <p style={{ fontSize: 13.5, color: 'var(--tx-3)', lineHeight: 1.65, marginTop: 18 }}>
-                3-month minimum, then month to month. Outbound takes a few
-                months to build up. A full email sequence runs about three
-                weeks, and the first opportunities usually come after that.
+              <p style={{ marginTop: 18 }}>
+                Three months minimum ($4,500 at the starting rate), then month to month.
               </p>
             </div>
 
@@ -250,7 +250,7 @@ export default function Home() {
               <p style={{ fontSize: 15, color: 'var(--tx-2)', lineHeight: 1.7, marginTop: 14 }}>
                 A qualified opportunity is a buyer who replies interested, asks
                 for pricing or agrees to a call. They come from email and
-                LinkedIn combined.
+                LinkedIn combined. Meetings, vendor approvals and contracts are not guaranteed.
               </p>
               <p style={{ fontSize: 13.5, color: 'var(--tx-3)', lineHeight: 1.65, marginTop: 14 }}>
                 PlumFlow only takes on companies it can help. If your territory
@@ -275,8 +275,8 @@ export default function Home() {
               <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 12 }}>
                 {[
                   'You do commercial service and maintenance, maintenance agreements, backflow testing or drain work.',
-                  'You have 5 to 25 staff.',
-                  'You have a licence and insurance, and the paperwork a buyer needs to approve you.',
+                  'You have at least five staff and capacity for more commercial work.',
+                  'You have a license and insurance, and the paperwork a buyer needs to approve you.',
                   'Someone on your team can take a meeting within one business day.',
                 ].map(t => (
                   <li key={t} style={{ display: 'flex', gap: 10, fontSize: 15, color: 'var(--tx-2)', lineHeight: 1.6 }}>
@@ -299,7 +299,7 @@ export default function Home() {
                     'You only do residential work.',
                     'You have fewer than 5 staff.',
                     "You can't commit for 3 months.",
-                    'You want guaranteed signed contracts. PlumFlow gets you the meetings, and you close the contracts.',
+                    'You want guaranteed signed contracts. Your team closes the contracts.',
                   ].map(t => (
                     <li key={t} style={{ display: 'flex', gap: 10, fontSize: 15, color: 'var(--tx-2)', lineHeight: 1.6 }}>
                       <X size={17} style={{ color: 'var(--tx-3)', flexShrink: 0, marginTop: 3 }} /> {t}
@@ -334,9 +334,9 @@ export default function Home() {
           <h2 className="h2 rv" data-d="1" style={{ margin: '18px 0 44px' }}>Three steps.</h2>
           <div className="grid-3">
             {[
-              ['Book a 15-minute call.', "You talk through your territory, your services and the work you want. If PlumFlow isn't a good fit, you'll hear it on the call."],
+              ['Book a 30-minute call.', "You talk through your territory, your services and the work you want. If PlumFlow isn't a good fit, you'll hear it on the call."],
               ['PlumFlow is set up for you.', 'Once you sign, PlumFlow is set up for your territory, your target companies and your services. Your sending mailboxes are set up too. This takes about a week.'],
-              ['PlumFlow starts.', 'It finds the buyers, writes, sends and follows up. You get a report every week, and a meeting each time a buyer says yes.'],
+              ['PlumFlow starts.', 'It finds the buyers, writes, sends and follows up. You get a report every week, and a handoff for every qualified opportunity.'],
             ].map(([title, body], i) => (
               <div key={title} className="card rv" data-d={String(i + 1)}>
                 <div className="step-num" style={{ marginBottom: 16 }}>{i + 1}</div>
@@ -348,21 +348,18 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── FINAL CTA ── */}
+      <BuyerGuide />
       <section className="sec" style={{ textAlign: 'center' }}>
         <div className="wrap">
-          <h2 className="h1 rv" style={{ fontSize: 'clamp(34px, 4.4vw, 56px)', maxWidth: 820, margin: '0 auto 18px' }}>
-            Someone is on the approved vendor list for every building in your area.{' '}
-            <span style={{ color: 'var(--accent)' }}>It could be you.</span>
+          <h2 className="h2" style={{marginBottom:18}}>
+            Which buildings could your team service next?
           </h2>
           <p className="lead rv" data-d="1" style={{ maxWidth: 560, margin: '0 auto 36px' }}>
-            Every month, maintenance contracts go to the plumber who got there
-            first. Book a 15-minute call and find out whether PlumFlow can work
-            in your territory.
+            Book a 30-minute call to review your territory, target buyers and pricing.
           </p>
           <div className="rv" data-d="2">
             <BookDemoButton className="btn btn-copper">
-              Book a 15-minute call <ArrowRight size={16} />
+              Book a 30-minute call <ArrowRight size={16} />
             </BookDemoButton>
           </div>
         </div>

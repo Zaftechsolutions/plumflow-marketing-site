@@ -501,3 +501,22 @@ html.fx .rv:not(.in) { opacity: 0; transform: translateY(22px); }
   .spec-strip-in span:nth-child(3) { display: none; }
   .spec-strip-in { justify-content: flex-start; }
 }
+
+.hero .h1 {font-size:clamp(36px,4.5vw,66px);overflow-wrap:anywhere}
+.pf-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px;margin:32px 0}
+.pf-grid input {display:block;width:100%;margin:6px 0 16px;padding:12px;border:1px solid #67858f;background:#152d38;color:white;border-radius:8px;font:inherit;font-size:16px}
+.pf-grid button {color:#98ecf0;background:none;border:none;font:inherit;text-decoration:underline;cursor:pointer}
+.pf-grid aside {background:#c1f1f1;color:#0b2731;border-radius:18px;padding:clamp(18px,3vw,40px);overflow-wrap:anywhere}
+.pf-grid strong {display:block;font-size:clamp(28px,3vw,42px);letter-spacing:-.04em}
+.pf-grid aside p {border-top:1px solid #83bfc2;padding:14px 0;color:inherit}
+#calculator h2,.pf-info h2 {margin:16px 0}
+.pf-info {max-width:850px}
+.pf-info details {border-bottom:1px solid #aabcc3;padding:18px 0}
+.pf-info summary {cursor:pointer;font-weight:600;font-size:18px}
+.pf-info p {line-height:1.7;margin-top:12px}
+.pf-info a {color:inherit;text-decoration:underline}
+@media(max-width:600px){.hero-grid{padding-top:30px}.hero-ctas .btn{white-space:normal}}
+@media(max-width:370px){
+  .nav-book{padding:8px;font-size:13px}
+  .nav-cta{gap:4px}
+}
